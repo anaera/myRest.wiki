@@ -16,3 +16,5 @@
 
 Конфигурационный файл **mega0.ini** содержит таблицу соответствия пинов pin megaD итемов items OPENHAB и их типов **Контакт** или **Выключатель**.
 
+
+Среда разработки [Project](https://github.com/anaera/myRest/tree/master/Projects), включая .bat файлы для компиляции.
