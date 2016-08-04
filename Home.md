@@ -8,5 +8,26 @@ myRest-сервлет, транслирующий асинхронные зап�
 
 Сервлет написан на JAVA и запускается на вебсервере JETTY на котором работает OPENHAB. Поэтому ему не требуется никаких дополнительных ресурсов.
 
-Для работы сервлета необходимо в каталоге /usr/share/openhab/webapps/ разместить структуру каталогов с исполняемым, библиотечным и конфигурационным файлами [myRest](https://github.com/anaera/myRest/tree/master/myRest)est. 
+Для работы сервлета необходимо в каталоге /usr/share/openhab/webapps/ разместить структуру каталогов с исполняемым, библиотечным и конфигурационным файлами [myRest](https://github.com/anaera/myRest/tree/master/myRestest).
+В конфигурационном файле
+`
+<!DOCTYPE web-app PUBLIC '-//Sun Microsystems, Inc.//DTD
+  Web Application 2.3//EN' 'http://java.sun.com/dtd/web-app_2_3.dtd'>
+ 
+<web-app>
+ 
+  <servlet>
+    <servlet-name>rest</servlet-name>
+    <servlet-class>my.rest.SrvltMyRest</servlet-class>
+  </servlet>
+ 
+  <servlet-mapping>
+    <servlet-name>rest</servlet-name>
+    <url-pattern>/rest</url-pattern>
+  </servlet-mapping>
+ 
+</web-app>`
+ указывается имя исполняемого файла-имя класса и имя ресурса в HTTP запросе.
+
+
 
