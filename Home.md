@@ -1,4 +1,8 @@
-### Welcome to the myRest wiki!
+1. Welcome to the myRest wiki
+2. Welcome to the myRest wik2
+
+
+###Welcome to the myRest wiki
 
 **myRest**-сервлет, транслирующий **асинхронные запросы** (срабатывание входов), посылаемые контроллером **MegaD** на сервер, в запросы **restAPI** OPENHAB. Для **синхронных запросов** (опрос кнопок) к контроллеру можно использовать стандартный **HTTP binding** OPENHAB.
 
@@ -21,3 +25,5 @@
 Конфигурационный файл **mega0.ini** содержит таблицу соответствия пинов (pin megaD) итемов (items OPENHAB) и их типов **Контакт** или **Выключатель** и лежит в корне исполняющей системы OPENHAB - /usr/share/openhab/.
 
 Среда разработки [Project](https://github.com/anaera/myRest/tree/master/Projects), включая .bat файлы для компиляции.
+
+### Расширение портов myRest!
