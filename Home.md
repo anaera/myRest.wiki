@@ -1,6 +1,3 @@
-1. Welcome to the myRest wiki
-2. Welcome to the myRest wik2
-
 
 ###Welcome to the myRest wiki
 
